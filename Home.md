@@ -1,6 +1,8 @@
 # Sorato (WIP)
 
-<img src="https://github.com/n0mimono/Sorato/wiki/Screenshots/screenshot_00.png" width="640">
+<img src="https://github.com/n0mimono/Sorato/wiki/Screenshots/screenshot_21.png" width="640">
+
+low-performance demo: https://n0mimono.github.io/Sorato/
 
 # Screenshots
 
