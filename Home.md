@@ -4,7 +4,7 @@
 
 WebGL demo (low-performance): https://n0mimono.github.io/Sorato/
 
-Video: https://youtu.be/4qf54N01Ruo
+Video demo: https://youtu.be/4qf54N01Ruo
 
 # Screenshots
 
