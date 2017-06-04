@@ -8,8 +8,6 @@ WebGL demo (low performance and some bugs): https://n0mimono.github.io/Sorato/
 
 # Screenshots
 
-<img src="https://github.com/n0mimono/Sorato/wiki/Screenshots/screenshot_a01.png" width="640">
-
 <img src="https://github.com/n0mimono/Sorato/wiki/Screenshots/screenshot_a02.png" width="640">
 
 <img src="https://github.com/n0mimono/Sorato/wiki/Screenshots/screenshot_a03.png" width="640">
